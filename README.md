@@ -1,8 +1,7 @@
 <div align="center">
   <a href="https://github.com/20morady">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=20C20EFF&center=true&vCenter=true&width=600&height=100&
-      lines=Hey%2C+I'm+Shayan+Morady+%3A);Full-Stack+Developer;Forex+Bot+Developer;Building+tools+with+code"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=20C20EFF&center=true&vCenter=true&width=600&height=100&lines=Hey%2C+I'm+Shayan+Morady+%3A);Full-Stack+Developer;Forex+Bot+Developer;Building+tools+with+code"
       alt="Hey, I'm Shayan Morady; Full-Stack Developer; Forex Bot Developer"
     />
   </a>
